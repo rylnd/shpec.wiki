@@ -1,0 +1,1 @@
+[[/images/screenshot.png|align=center]]
